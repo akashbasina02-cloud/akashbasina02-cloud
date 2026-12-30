@@ -177,9 +177,9 @@ All seven public projects from [this account](https://github.com/akashbasina02-c
 <details open>
 <summary><h2>GitHub in numbers</h2></summary>
 
-<img src="github-metrics-spectrum.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and earned repository stars" width="100%"/>
+<img src="github-metrics-overview.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and featured projects" width="100%"/>
 
-<sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by the seven project repositories on this account; the source account's AutoCAD repo has no language classification. Public stars are the total earned across the two accounts at the dated snapshot.</sub>
+<sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by the seven project repositories on this account; the source account's AutoCAD repo has no language classification. Live stars for each account are displayed separately below.</sub>
 
 ### Live repository stars
 
