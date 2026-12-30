@@ -5,7 +5,7 @@
 <!-- Animated text powered by DenverCoder1's Readme Typing SVG: https://github.com/DenverCoder1/readme-typing-svg -->
 <a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=FA93BC&background=171329&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Full-Stack%20Development;Building%20practical%20AI%20and%20analytics%20projects;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Full-Stack Development; building practical projects; consistency builds mastery"/></a>
 
-<a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my original projects"/></a>
+<a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my projects"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud?style=for-the-badge&label=Total%20earned%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Total earned stars"/></a>
@@ -179,20 +179,16 @@ All seven public projects from [this account](https://github.com/akashbasina02-c
 
 <img src="github-metrics-overview.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and featured projects" width="100%"/>
 
-<sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by the seven project repositories on this account; the source account's AutoCAD repo has no language classification. Live stars for each account are displayed separately below.</sub>
+<sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by the seven project repositories on this account; the AutoCAD repo has no language classification. Live stars for this account are displayed below.</sub>
 
 ### Live repository stars
 
 <a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud?style=for-the-badge&label=Total%20earned%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Total earned stars"/></a>
 <a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
-<a href="https://github.com/basinaakash20-eng?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/basinaakash20-eng?style=for-the-badge&label=Other%20account%20stars&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="Total stars on my other account"/></a>
 
-<sub>Counts update automatically from GitHub. Click a project’s star badge to open its repository.</sub>
+<sub>Counts update automatically from this GitHub account. Click a project’s star badge to open its repository.</sub>
 
-[Other portfolio account activity](https://github.com/basinaakash20-eng) · [Original project account activity](https://github.com/akashbasina02-cloud)
-
-<a href="https://github.com/basinaakash20-eng?tab=repositories"><img src="https://img.shields.io/github/followers/basinaakash20-eng?style=for-the-badge&label=Portfolio%20followers&labelColor=171329&color=7C3AED" alt="Portfolio followers"/></a>
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Project%20account%20followers&labelColor=171329&color=16A085" alt="Original project account followers"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Followers&labelColor=171329&color=16A085" alt="GitHub followers"/></a>
 
 </details>
 
@@ -201,9 +197,8 @@ All seven public projects from [this account](https://github.com/akashbasina02-c
 <summary><h2>Connect</h2></summary>
 
 - [LinkedIn: Akash Basina](https://www.linkedin.com/in/akash-basina-4b3346393?)
-- [Original project account](https://github.com/akashbasina02-cloud)
+- [GitHub profile](https://github.com/akashbasina02-cloud)
 - [Profile repository](https://github.com/akashbasina02-cloud/akashbasina02-cloud)
-- [Other portfolio account](https://github.com/basinaakash20-eng)
 
 If a project is useful to you, a GitHub star or constructive feedback is appreciated.
 
