@@ -8,7 +8,7 @@
 <a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my original projects"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
-<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Project%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Live stars on Basiana-akash"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud?style=for-the-badge&label=Total%20earned%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Total earned stars"/></a>
 
 **[Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
@@ -127,15 +127,15 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 
 All seven public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
 
-| Project | Area | Stack / topic |
-|---|---|---|
-| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation |
-| [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps |
-| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting |
-| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay |
-| [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures |
-| [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals |
-| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning |
+| Project | Area | Stack / topic | Stars |
+|---|---|---|---|
+| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/POLARCONNECT?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/TourInsight?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/smart-sales-analyzers-python?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | <a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/Quiz-game?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | <a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/python-practice?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | <a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/c_program-?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/AutoCAD-Basic-Drawings?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
 
 </details>
 
@@ -181,7 +181,13 @@ All seven public projects from [this account](https://github.com/akashbasina02-c
 
 <sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by the seven project repositories on this account; the source account's AutoCAD repo has no language classification. Public stars are the total earned across the two accounts at the dated snapshot.</sub>
 
-<a href="https://github.com/basinaakash20-eng/Basiana-akash"><img src="https://img.shields.io/github/stars/basinaakash20-eng/Basiana-akash?style=for-the-badge&label=Community%20stars&color=DB2777&logo=github&logoColor=FA93BC" alt="Live repository stars for Basiana-akash"/></a>
+### Live repository stars
+
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud?style=for-the-badge&label=Total%20earned%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Total earned stars"/></a>
+<a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
+<a href="https://github.com/basinaakash20-eng?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/basinaakash20-eng?style=for-the-badge&label=Other%20account%20stars&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="Total stars on my other account"/></a>
+
+<sub>Counts update automatically from GitHub. Click a project’s star badge to open its repository.</sub>
 
 [Other portfolio account activity](https://github.com/basinaakash20-eng) · [Original project account activity](https://github.com/akashbasina02-cloud)
 
