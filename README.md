@@ -3,12 +3,12 @@
 <a href="https://github.com/akashbasina02-cloud"><img src="hero-spectrum.svg" width="100%" alt="Basina Akash — developer portfolio"/></a>
 
 <!-- Animated text powered by DenverCoder1's Readme Typing SVG: https://github.com/DenverCoder1/readme-typing-svg -->
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=FA93BC&background=171329&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Full-Stack%20Development;Building%20practical%20AI%20and%20analytics%20projects;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Full-Stack Development; building practical projects; consistency builds mastery"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=FA93BC&background=171329&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Data%20Engineering;Building%20SQL%20pipelines%20and%20analytics;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Data Engineering; building SQL pipelines and analytics; consistency builds mastery"/></a>
 
 <a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my projects"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
-<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-18-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="18 earned stars, verified 31 December 2026"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 31 December 2026"/></a>
 
 **[Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
@@ -16,13 +16,15 @@
 
 ## About me
 
-I'm **Basina Akash**, a computer science and data science learner who enjoys turning practical problems into software. My projects explore AI-assisted applications, data analysis, full-stack development, engineering design and interactive industrial process digital twins.
+I'm **Basina Akash**, a computer science and data science learner who enjoys turning practical problems into software. My projects explore AI-assisted applications, data analysis, SQL data engineering, full-stack development, engineering design and interactive industrial process digital twins.
 
 - **Build:** interactive applications, simulations and analytics tools.
 - **Learn:** programming fundamentals, data structures, software development and testing.
 - **Improve:** document the work, test assumptions and keep refining the result.
 
-**Latest build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
+**Featured build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
+
+**Latest build: [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System)** — a SQL-only DBMS and data engineering capstone with a star schema, incremental ETL pipeline, data quality and advanced analytical SQL on 4,016 synthetic arrivals.
 
 > Consistency builds mastery.
 
@@ -33,6 +35,7 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 <summary><h2>Featured work</h2></summary>
 
 <div align="center">
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — project documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-spectrum.svg" width="24%" alt="TourInsight — source and documentation"/></a>
@@ -41,7 +44,27 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 </div>
 
 <details open>
-<summary><b>01 / SafeTwin — AI-powered factory-wide process digital twin</b></summary>
+<summary><b>01 / Software Management System — SQL-only Data Engineering</b></summary>
+
+**Relational database. Incremental pipelines. Trusted analytics.**
+
+A university DBMS capstone extended into an SQL-only batch data warehouse for software asset and installation analytics.
+
+- **Database:** six relational tables, keys and constraints, CRUD, views and license expiry reporting.
+- **Data engineering:** star schema, incremental watermark, deduplication, late-arrival handling, versioned corrections, quality quarantine and ETL audit reconciliation.
+- **Analytics:** CTEs, window functions, ranking, cumulative trends, indexes and EXPLAIN query plans.
+- **Evidence:** 4,016 synthetic raw arrivals, 4,001 unique facts and 36 passed compatibility checks; native MySQL execution remains unverified.
+- **Technical stack:** SQL · MySQL 8 · no application code or external scripts.
+
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Software Management System repository"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/09_incremental_etl.sql"><img src="https://img.shields.io/badge/View-ETL%20Pipeline-16A085?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View SQL ETL pipeline"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/11_warehouse_analytics.sql"><img src="https://img.shields.io/badge/View-Analytics-1594BD?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View advanced SQL analytics"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/12_warehouse_validation.sql"><img src="https://img.shields.io/badge/View-Validation-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View data quality checks"/></a>
+
+</details>
+
+<details open>
+<summary><b>02 / SafeTwin — AI-powered factory-wide process digital twin</b></summary>
 
 **Predict. Simulate. Prevent.**
 
@@ -66,7 +89,7 @@ A software-only industrial digital twin prototype with two simulated production 
 </details>
 
 <details>
-<summary><b>02 / POLARCONNECT — project details</b></summary>
+<summary><b>03 / POLARCONNECT — project details</b></summary>
 
 **Antarctic research station digital twin and decision support**
 
@@ -90,7 +113,7 @@ A prototype for studying resource forecasting, operational risks and predictive 
 </details>
 
 <details>
-<summary><b>03 / TourInsight — project details</b></summary>
+<summary><b>04 / TourInsight — project details</b></summary>
 
 **Smart travel planning, mapping and assistance**
 
@@ -114,7 +137,7 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 </details>
 
 <details>
-<summary><b>04 / Smart Sales Analyzers — project details</b></summary>
+<summary><b>05 / Smart Sales Analyzers — project details</b></summary>
 
 **Python analytics, simulation and business reports**
 
@@ -138,7 +161,7 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 </details>
 
 <details>
-<summary><b>05 / Quiz Game — C++ application project</b></summary>
+<summary><b>06 / Quiz Game — C++ application project</b></summary>
 
 **Interactive console-based quiz application**
 
@@ -159,13 +182,14 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 
 <a id="project-index"></a>
 <details open>
-<summary><h2>Complete project index · 8 projects</h2></summary>
+<summary><h2>Complete project index · 9 projects</h2></summary>
 
-All eight public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
+All nine public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
 
 | Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
-| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 2](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
+| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
+| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
 | [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
@@ -174,12 +198,12 @@ All eight public projects from [this account](https://github.com/akashbasina02-c
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | **[⭐ 2](https://github.com/akashbasina02-cloud/c_program-/stargazers)** |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
 
-**Project stars: 16** · **Profile repository: 2** · **Total earned: 18**
+**Project stars: 18** · **Profile repository: 2** · **Total earned: 20**
 
 <sub>Verified directly on GitHub, 31 December 2026. Click a star count to view its current GitHub stargazers.</sub>
 
 <details>
-<summary><b>06 / Python Practice — programming foundations</b></summary>
+<summary><b>07 / Python Practice — programming foundations</b></summary>
 
 Python programming exercises covering loops, functions and data structures.
 
@@ -188,7 +212,7 @@ Python programming exercises covering loops, functions and data structures.
 </details>
 
 <details>
-<summary><b>07 / C Programming — programming foundations</b></summary>
+<summary><b>08 / C Programming — programming foundations</b></summary>
 
 C language fundamentals and practice programs.
 
@@ -197,7 +221,7 @@ C language fundamentals and practice programs.
 </details>
 
 <details>
-<summary><b>08 / AutoCAD Basic Drawings — engineering design</b></summary>
+<summary><b>09 / AutoCAD Basic Drawings — engineering design</b></summary>
 
 Engineering drawings, CAD, projections and dimensioning.
 
@@ -212,6 +236,8 @@ Engineering drawings, CAD, projections and dimensioning.
 <summary><h2>Skills and tools</h2></summary>
 
 <div align="center">
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/SQL-DB2777?style=for-the-badge" alt="SQL"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD343" alt="Python"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC&type=repositories"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=FFFFFF" alt="C"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC%2B%2B&type=repositories"><img src="https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF" alt="C++"/></a>
@@ -237,6 +263,7 @@ Engineering drawings, CAD, projections and dimensioning.
 | Programming | Python, C, C++, JavaScript |
 | Web development | React, Vite, Tailwind CSS, Node.js, Express |
 | Data science | pandas, NumPy, Matplotlib, data cleaning, KPIs, reporting, supervised ML |
+| Data engineering | SQL, MySQL, relational modeling, star schema, incremental ETL, data quality, window functions |
 | Geospatial | MapLibre, OpenStreetMap, route visualization |
 | Quality | Unit tests, documentation, reproducible project outputs |
 | Engineering | AutoCAD, projections, interactive 3D digital twins and process simulation |
@@ -247,15 +274,15 @@ Engineering drawings, CAD, projections and dimensioning.
 <details open>
 <summary><h2>GitHub in numbers</h2></summary>
 
-<img src="github-metrics-safetwin.svg" alt="Verified public project repository counts and project categories" width="100%"/>
+<img src="github-metrics-sql.svg" alt="Verified public project repository counts and project categories" width="100%"/>
 
 <sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. Account-wide and per-project earned stars are verified snapshots; click a count in the project index for the current GitHub page.</sub>
 
 ### GitHub repository stars
 
-**18 total earned stars** · Verified 31 December 2026 (16 across 8 projects + 2 on this profile repository).
+**20 total earned stars** · Verified 31 December 2026 (18 across 9 projects + 2 on this profile repository).
 
-<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-18-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="18 earned stars, verified 31 December 2026"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 31 December 2026"/></a>
 <a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
 
 <sub>Project counts and the account-wide total are verified snapshots dated above. GitHub's native Stars tab counts repositories starred by this user, not stars earned.</sub>
