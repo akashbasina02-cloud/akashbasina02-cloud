@@ -8,7 +8,7 @@
 <a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my projects"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
-<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud?style=for-the-badge&label=Total%20earned%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Total earned stars"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-18-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="18 earned stars, verified 31 December 2026"/></a>
 
 **[Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
@@ -245,14 +245,16 @@ Engineering drawings, CAD, projections and dimensioning.
 
 <img src="github-metrics-safetwin.svg" alt="Verified public project repository counts and project categories" width="100%"/>
 
-<sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. Live stars for this account are displayed below.</sub>
+<sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. The account-wide earned-stars total is a verified snapshot; individual repository badges remain live.</sub>
 
-### Live repository stars
+### GitHub repository stars
 
-<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud?style=for-the-badge&label=Total%20earned%20stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Total earned stars"/></a>
+**18 total earned stars** · Verified 31 December 2026 (16 across 8 projects + 2 on this profile repository).
+
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-18-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="18 earned stars, verified 31 December 2026"/></a>
 <a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
 
-<sub>Counts update automatically from this GitHub account. Click a project’s star badge to open its repository.</sub>
+<sub>Individual repository badges update automatically. The verified account-wide total is dated above; GitHub's native Stars tab counts repositories starred by this user, not stars earned.</sub>
 
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Followers&labelColor=171329&color=16A085" alt="GitHub followers"/></a>
 
