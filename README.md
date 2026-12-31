@@ -32,15 +32,15 @@ I'm **Basina Akash**, a computer science and data science student aspiring to wo
 <details open>
 <summary><h2>Featured work</h2></summary>
 
-<sub>Ordered by technical ambition and project type: digital twins, data engineering, applied software, then foundations. Repository documentation and available execution evidence reviewed 1 January 2027 (IST).</sub>
+<sub>Featured projects ordered by portfolio priority, followed by engineering design and programming foundations. Repository documentation and available execution evidence reviewed 1 January 2027 (IST).</sub>
 
 <div align="center">
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-wide-spectrum.svg" width="100%" alt="TourInsight — source and documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-verified-spectrum.svg" width="100%" alt="POLARCONNECT — runnable scenario lab and documented prototype"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-verified-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
-<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-spectrum.svg" width="32%" alt="TourInsight — source and documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="32%" alt="Smart Sales Analyzers — source and documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="32%" alt="Quiz Game — C++ source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="49%" alt="Smart Sales Analyzers — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="49%" alt="Quiz Game — C++ source and documentation"/></a>
 </div>
 
 <details open>
@@ -71,7 +71,32 @@ A software-only industrial digital twin prototype with two simulated production 
 </details>
 
 <details open>
-<summary><b>02 / POLARCONNECT — Antarctic station digital twin</b></summary>
+<summary><b>02 / TourInsight — project details</b></summary>
+
+**Smart travel planning, mapping and assistance**
+
+A full-stack travel-planning prototype documented as a Smart India Hackathon project. It combines personalized itineraries, budget planning, mapping and travel safety.
+
+- **Features:** travel planning, maps, weather, nearby essentials, guides and offline information.
+- **Implementation:** React, Vite, Tailwind CSS, Node.js, Express, MapLibre and optional Gemini assistance.
+- **Verification:** npm install, strict lint, production build, six authentication/ownership tests and local API/UI smoke checks passed; environment template and dependency lockfile added.
+
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight source code"/></a>
+<a href="https://skilled-tour-insight-go.base44.app/"><img src="https://img.shields.io/badge/Open-Prototype%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="TourInsight original prototype reference"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight/tree/main/TourInsight"><img src="https://img.shields.io/badge/View-Documentation-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight/blob/main/TourInsight/VERIFICATION.md"><img src="https://img.shields.io/badge/View-Verification-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight build and test evidence"/></a>
+
+<details>
+<summary>View actual itinerary and budget screens</summary>
+
+[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/TourInsight/main/TourInsight/TourInsight_Images/screenshots/itinerary-overview.png" width="48%" alt="TourInsight itinerary"/>](https://github.com/akashbasina02-cloud/TourInsight) [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/TourInsight/main/TourInsight/TourInsight_Images/screenshots/budget.png" width="48%" alt="TourInsight budget"/>](https://github.com/akashbasina02-cloud/TourInsight)
+
+</details>
+
+</details>
+
+<details open>
+<summary><b>03 / POLARCONNECT — Antarctic station digital twin</b></summary>
 
 **Antarctic research station digital twin and decision support**
 
@@ -97,7 +122,7 @@ A prototype for studying resource forecasting, operational risks and predictive 
 </details>
 
 <details open>
-<summary><b>03 / Software Management System — SQL-only Data Engineering</b></summary>
+<summary><b>04 / Software Management System — SQL-only Data Engineering</b></summary>
 
 **Relational database. Incremental pipelines. Trusted analytics.**
 
@@ -113,31 +138,6 @@ A university DBMS capstone extended into an SQL-only batch data warehouse for so
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/09_incremental_etl.sql"><img src="https://img.shields.io/badge/View-ETL%20Pipeline-16A085?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View SQL ETL pipeline"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/11_warehouse_analytics.sql"><img src="https://img.shields.io/badge/View-Analytics-1594BD?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View advanced SQL analytics"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/13_assertions.sql"><img src="https://img.shields.io/badge/View-Validation-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View data quality checks"/></a>
-
-</details>
-
-<details>
-<summary><b>04 / TourInsight — project details</b></summary>
-
-**Smart travel planning, mapping and assistance**
-
-A full-stack travel-planning prototype documented as a Smart India Hackathon project. It combines personalized itineraries, budget planning, mapping and travel safety.
-
-- **Features:** travel planning, maps, weather, nearby essentials, guides and offline information.
-- **Implementation:** React, Vite, Tailwind CSS, Node.js, Express, MapLibre and optional Gemini assistance.
-- **Verification:** npm install, strict lint, production build, six authentication/ownership tests and local API/UI smoke checks passed; environment template and dependency lockfile added.
-
-<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight source code"/></a>
-<a href="https://skilled-tour-insight-go.base44.app/"><img src="https://img.shields.io/badge/Open-Prototype%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="TourInsight original prototype reference"/></a>
-<a href="https://github.com/akashbasina02-cloud/TourInsight/tree/main/TourInsight"><img src="https://img.shields.io/badge/View-Documentation-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/TourInsight/blob/main/TourInsight/VERIFICATION.md"><img src="https://img.shields.io/badge/View-Verification-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight build and test evidence"/></a>
-
-<details>
-<summary>View actual itinerary and budget screens</summary>
-
-[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/TourInsight/main/TourInsight/TourInsight_Images/screenshots/itinerary-overview.png" width="48%" alt="TourInsight itinerary"/>](https://github.com/akashbasina02-cloud/TourInsight) [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/TourInsight/main/TourInsight/TourInsight_Images/screenshots/budget.png" width="48%" alt="TourInsight budget"/>](https://github.com/akashbasina02-cloud/TourInsight)
-
-</details>
 
 </details>
 
@@ -196,9 +196,9 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 | Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
 | [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
+| [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
-| [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
 | [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
