@@ -163,16 +163,20 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 
 All eight public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
 
-| Project | Area | Stack / topic | Stars |
+| Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
-| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | <a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/SafeTwin?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/POLARCONNECT?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/TourInsight?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/smart-sales-analyzers-python?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | <a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/Quiz-game?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | <a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/python-practice?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | <a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/c_program-?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
-| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/AutoCAD-Basic-Drawings?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 2](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
+| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
+| [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
+| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
+| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
+| [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | **[⭐ 2](https://github.com/akashbasina02-cloud/python-practice/stargazers)** |
+| [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | **[⭐ 2](https://github.com/akashbasina02-cloud/c_program-/stargazers)** |
+| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
+
+**Project stars: 16** · **Profile repository: 2** · **Total earned: 18**
+
+<sub>Verified directly on GitHub, 31 December 2026. Click a star count to view its current GitHub stargazers.</sub>
 
 <details>
 <summary><b>06 / Python Practice — programming foundations</b></summary>
@@ -245,7 +249,7 @@ Engineering drawings, CAD, projections and dimensioning.
 
 <img src="github-metrics-safetwin.svg" alt="Verified public project repository counts and project categories" width="100%"/>
 
-<sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. The account-wide earned-stars total is a verified snapshot; individual repository badges remain live.</sub>
+<sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. Account-wide and per-project earned stars are verified snapshots; click a count in the project index for the current GitHub page.</sub>
 
 ### GitHub repository stars
 
@@ -254,7 +258,7 @@ Engineering drawings, CAD, projections and dimensioning.
 <a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-18-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="18 earned stars, verified 31 December 2026"/></a>
 <a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
 
-<sub>Individual repository badges update automatically. The verified account-wide total is dated above; GitHub's native Stars tab counts repositories starred by this user, not stars earned.</sub>
+<sub>Project counts and the account-wide total are verified snapshots dated above. GitHub's native Stars tab counts repositories starred by this user, not stars earned.</sub>
 
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Followers&labelColor=171329&color=16A085" alt="GitHub followers"/></a>
 
