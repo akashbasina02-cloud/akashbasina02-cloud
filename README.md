@@ -24,8 +24,6 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 
 **Featured build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
 
-**Latest build: [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System)** — a SQL-only DBMS and data engineering capstone with a star schema, incremental ETL pipeline, data quality and advanced analytical SQL on 4,016 synthetic arrivals.
-
 > Consistency builds mastery.
 
 <sub>Click any section title to expand or collapse it. Project cards and technology badges are clickable.</sub>
@@ -34,37 +32,19 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 <details open>
 <summary><h2>Featured work</h2></summary>
 
+<sub>Ordered by technical complexity, implementation depth and demonstrated results.</sub>
+
 <div align="center">
-<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — project documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-spectrum.svg" width="24%" alt="TourInsight — source and documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="24%" alt="Smart Sales Analyzers — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — project documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="24%" alt="Quiz Game — C++ source and documentation"/></a>
 </div>
 
 <details open>
-<summary><b>01 / Software Management System — SQL-only Data Engineering</b></summary>
-
-**Relational database. Incremental pipelines. Trusted analytics.**
-
-A university DBMS capstone extended into an SQL-only batch data warehouse for software asset and installation analytics.
-
-- **Database:** six relational tables, keys and constraints, CRUD, views and license expiry reporting.
-- **Data engineering:** star schema, incremental watermark, deduplication, late-arrival handling, versioned corrections, quality quarantine and ETL audit reconciliation.
-- **Analytics:** CTEs, window functions, ranking, cumulative trends, indexes and EXPLAIN query plans.
-- **Evidence:** 4,016 synthetic raw arrivals, 4,001 unique facts and 36 passed compatibility checks; native MySQL execution remains unverified.
-- **Technical stack:** SQL · MySQL 8 · no application code or external scripts.
-
-<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Software Management System repository"/></a>
-<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/09_incremental_etl.sql"><img src="https://img.shields.io/badge/View-ETL%20Pipeline-16A085?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View SQL ETL pipeline"/></a>
-<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/11_warehouse_analytics.sql"><img src="https://img.shields.io/badge/View-Analytics-1594BD?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View advanced SQL analytics"/></a>
-<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/12_warehouse_validation.sql"><img src="https://img.shields.io/badge/View-Validation-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View data quality checks"/></a>
-
-</details>
-
-<details open>
-<summary><b>02 / SafeTwin — AI-powered factory-wide process digital twin</b></summary>
+<summary><b>01 / SafeTwin — AI-powered factory-wide process digital twin</b></summary>
 
 **Predict. Simulate. Prevent.**
 
@@ -88,32 +68,28 @@ A software-only industrial digital twin prototype with two simulated production 
 
 </details>
 
-<details>
-<summary><b>03 / POLARCONNECT — project details</b></summary>
+<details open>
+<summary><b>02 / Software Management System — SQL-only Data Engineering</b></summary>
 
-**Antarctic research station digital twin and decision support**
+**Relational database. Incremental pipelines. Trusted analytics.**
 
-A prototype for studying resource forecasting, operational risks and predictive maintenance in remote Antarctic research stations.
+A university DBMS capstone extended into an SQL-only batch data warehouse for software asset and installation analytics.
 
-- **What it explores:** energy, fuel, water, food, environment and station monitoring.
-- **How it helps:** scenario simulation, fault forecasts, root-cause explanations and response comparison.
-- **Technical evidence:** walkthroughs, dashboard images, simulation lab and documentation.
+- **Database:** six relational tables, keys and constraints, CRUD, views and license expiry reporting.
+- **Data engineering:** star schema, incremental watermark, deduplication, late-arrival handling, versioned corrections, quality quarantine and ETL audit reconciliation.
+- **Analytics:** CTEs, window functions, ranking, cumulative trends, indexes and EXPLAIN query plans.
+- **Evidence:** 4,016 synthetic raw arrivals, 4,001 unique facts and 36 passed compatibility checks; native MySQL execution remains unverified.
+- **Technical stack:** SQL · MySQL 8 · no application code or external scripts.
 
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT repository"/></a>
-<a href="https://polar-station-twin.akashbasina02.chatgpt.site"><img src="https://img.shields.io/badge/Open-Demo%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT demo reference"/></a>
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md"><img src="https://img.shields.io/badge/View-Architecture-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT documentation"/></a>
-
-<details>
-<summary>View the actual project presentation</summary>
-
-[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/POLARCONNECT/main/assets/images/00-polarconnect-presentation-visual.png" width="100%" alt="POLARCONNECT project presentation"/>](https://github.com/akashbasina02-cloud/POLARCONNECT)
-
-</details>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Software Management System repository"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/09_incremental_etl.sql"><img src="https://img.shields.io/badge/View-ETL%20Pipeline-16A085?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View SQL ETL pipeline"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/11_warehouse_analytics.sql"><img src="https://img.shields.io/badge/View-Analytics-1594BD?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View advanced SQL analytics"/></a>
+<a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/12_warehouse_validation.sql"><img src="https://img.shields.io/badge/View-Validation-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View data quality checks"/></a>
 
 </details>
 
 <details>
-<summary><b>04 / TourInsight — project details</b></summary>
+<summary><b>03 / TourInsight — project details</b></summary>
 
 **Smart travel planning, mapping and assistance**
 
@@ -137,7 +113,7 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 </details>
 
 <details>
-<summary><b>05 / Smart Sales Analyzers — project details</b></summary>
+<summary><b>04 / Smart Sales Analyzers — project details</b></summary>
 
 **Python analytics, simulation and business reports**
 
@@ -155,6 +131,30 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 <summary>View actual KPI dashboard</summary>
 
 [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/smart-sales-analyzers-python/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer/outputs/02_kpi_dashboard_overview.png" width="100%" alt="Smart Sales Analyzer KPI dashboard"/>](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python)
+
+</details>
+
+</details>
+
+<details>
+<summary><b>05 / POLARCONNECT — project details</b></summary>
+
+**Antarctic research station digital twin and decision support**
+
+A prototype for studying resource forecasting, operational risks and predictive maintenance in remote Antarctic research stations.
+
+- **What it explores:** energy, fuel, water, food, environment and station monitoring.
+- **How it helps:** scenario simulation, fault forecasts, root-cause explanations and response comparison.
+- **Technical evidence:** walkthroughs, dashboard images, simulation lab and documentation.
+
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT repository"/></a>
+<a href="https://polar-station-twin.akashbasina02.chatgpt.site"><img src="https://img.shields.io/badge/Open-Demo%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT demo reference"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md"><img src="https://img.shields.io/badge/View-Architecture-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT documentation"/></a>
+
+<details>
+<summary>View the actual project presentation</summary>
+
+[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/POLARCONNECT/main/assets/images/00-polarconnect-presentation-visual.png" width="100%" alt="POLARCONNECT project presentation"/>](https://github.com/akashbasina02-cloud/POLARCONNECT)
 
 </details>
 
@@ -188,11 +188,11 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 
 | Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
-| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
 | [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
-| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
+| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
+| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
 | [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | **[⭐ 2](https://github.com/akashbasina02-cloud/python-practice/stargazers)** |
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | **[⭐ 2](https://github.com/akashbasina02-cloud/c_program-/stargazers)** |
