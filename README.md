@@ -24,26 +24,6 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 
 **Latest build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
 
-**Project shortcuts** — explore any project or click its live star badge.
-
-<div align="center">
-
-<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/badge/Project-SafeTwin-16A085?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="SafeTwin repository"/></a> <a href="https://github.com/akashbasina02-cloud/SafeTwin/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/SafeTwin?style=for-the-badge&label=Stars&labelColor=171329&color=16A085&logo=github&logoColor=FFFFFF" alt="SafeTwin live stars"/></a>
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/Project-POLARCONNECT-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="POLARCONNECT repository"/></a> <a href="https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/POLARCONNECT?style=for-the-badge&label=Stars&labelColor=171329&color=1594BD&logo=github&logoColor=FFFFFF" alt="POLARCONNECT live stars"/></a>
-<br/>
-<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/Project-TourInsight-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="TourInsight repository"/></a> <a href="https://github.com/akashbasina02-cloud/TourInsight/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/TourInsight?style=for-the-badge&label=Stars&labelColor=171329&color=7C3AED&logo=github&logoColor=FFFFFF" alt="TourInsight live stars"/></a>
-<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/badge/Project-Smart%20Sales-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="Smart Sales repository"/></a> <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/smart-sales-analyzers-python?style=for-the-badge&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FFFFFF" alt="Smart Sales live stars"/></a>
-<br/>
-<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="https://img.shields.io/badge/Project-Quiz%20Game-E04786?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="Quiz Game repository"/></a> <a href="https://github.com/akashbasina02-cloud/Quiz-game/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/Quiz-game?style=for-the-badge&label=Stars&labelColor=171329&color=E04786&logo=github&logoColor=FFFFFF" alt="Quiz Game live stars"/></a>
-<a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/badge/Project-Python%20Practice-3776AB?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="Python Practice repository"/></a> <a href="https://github.com/akashbasina02-cloud/python-practice/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/python-practice?style=for-the-badge&label=Stars&labelColor=171329&color=3776AB&logo=github&logoColor=FFFFFF" alt="Python Practice live stars"/></a>
-<br/>
-<a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/badge/Project-C%20Programming-4565BF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="C Programming repository"/></a> <a href="https://github.com/akashbasina02-cloud/c_program-/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/c_program-?style=for-the-badge&label=Stars&labelColor=171329&color=4565BF&logo=github&logoColor=FFFFFF" alt="C Programming live stars"/></a>
-<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/Project-AutoCAD-D34258?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="AutoCAD repository"/></a> <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/AutoCAD-Basic-Drawings?style=for-the-badge&label=Stars&labelColor=171329&color=D34258&logo=github&logoColor=FFFFFF" alt="AutoCAD live stars"/></a>
-
-<a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="https://img.shields.io/badge/Try-SafeTwin%20Live-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Launch the public SafeTwin simulation"/></a>
-
-</div>
-
 > Consistency builds mastery.
 
 <sub>Click any section title to expand or collapse it. Project cards and technology badges are clickable.</sub>
@@ -96,7 +76,9 @@ A prototype for studying resource forecasting, operational risks and predictive 
 - **How it helps:** scenario simulation, fault forecasts, root-cause explanations and response comparison.
 - **Technical evidence:** walkthroughs, dashboard images, simulation lab and documentation.
 
-[Repository →](https://github.com/akashbasina02-cloud/POLARCONNECT) · [Project demo link →](https://polar-station-twin.akashbasina02.chatgpt.site) · [Architecture and workflow →](https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md)
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT repository"/></a>
+<a href="https://polar-station-twin.akashbasina02.chatgpt.site"><img src="https://img.shields.io/badge/Open-Demo%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT demo reference"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md"><img src="https://img.shields.io/badge/View-Architecture-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT documentation"/></a>
 
 <details>
 <summary>View the actual project presentation</summary>
@@ -118,7 +100,9 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 - **Implementation:** React, Vite, Tailwind CSS, Node.js, Express, MapLibre and optional Gemini assistance.
 - **Technical evidence:** feature walkthroughs, frontend/backend source and screenshots.
 
-[Repository →](https://github.com/akashbasina02-cloud/TourInsight) · [Project documentation →](https://github.com/akashbasina02-cloud/TourInsight/tree/main/TourInsight) · [Project demo link →](https://skilled-tour-insight-go.base44.app/)
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight source code"/></a>
+<a href="https://skilled-tour-insight-go.base44.app/"><img src="https://img.shields.io/badge/Open-Project%20Demo-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="TourInsight project demo"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight/tree/main/TourInsight"><img src="https://img.shields.io/badge/View-Documentation-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight documentation"/></a>
 
 <details>
 <summary>View actual itinerary and budget screens</summary>
@@ -140,7 +124,9 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 - **Implementation:** pandas, NumPy, Matplotlib, ipywidgets and unittest.
 - **Technical evidence:** synthetic dataset, executive dashboard, scenario outputs and automated test suite.
 
-[Repository →](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) · [Code and documentation →](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/tree/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer) · [Test suite →](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/tree/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer/tests)
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Smart Sales repository"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/tree/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer"><img src="https://img.shields.io/badge/View-Code%20and%20Docs-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Smart Sales code and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/tree/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer/tests"><img src="https://img.shields.io/badge/View-Test%20Suite-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Smart Sales test suite"/></a>
 
 <details>
 <summary>View actual KPI dashboard</summary>
@@ -161,7 +147,9 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 - **Features:** multiple-choice questions, answer input, score tracking and replay.
 - **Implementation:** C++ console application.
 
-[Explore the Quiz Game repository →](https://github.com/akashbasina02-cloud/Quiz-game)
+<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Quiz Game source code"/></a>
+<a href="https://github.com/akashbasina02-cloud/Quiz-game/blob/main/Cpp-Quiz-Game/Cpp-Quiz-Game/README.md"><img src="https://img.shields.io/badge/View-How%20to%20Run-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Quiz Game run instructions"/></a>
+<a href="https://github.com/akashbasina02-cloud/Quiz-game/tree/main/Cpp-Quiz-Game/Cpp-Quiz-Game/screenshots"><img src="https://img.shields.io/badge/View-Screenshots-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Quiz Game screenshots"/></a>
 
 </details>
 
@@ -185,6 +173,33 @@ All eight public projects from [this account](https://github.com/akashbasina02-c
 | [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | <a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/python-practice?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | <a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/c_program-?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/AutoCAD-Basic-Drawings?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
+
+<details>
+<summary><b>06 / Python Practice — programming foundations</b></summary>
+
+Python programming exercises covering loops, functions and data structures.
+
+<a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Python Practice source code"/></a>
+
+</details>
+
+<details>
+<summary><b>07 / C Programming — programming foundations</b></summary>
+
+C language fundamentals and practice programs.
+
+<a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="C Programming source code"/></a>
+
+</details>
+
+<details>
+<summary><b>08 / AutoCAD Basic Drawings — engineering design</b></summary>
+
+Engineering drawings, CAD, projections and dimensioning.
+
+<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/View-Drawings-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AutoCAD drawings"/></a>
+
+</details>
 
 </details>
 
