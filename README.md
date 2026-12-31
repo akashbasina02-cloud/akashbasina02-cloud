@@ -32,15 +32,15 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 <details open>
 <summary><h2>Featured work</h2></summary>
 
-<sub>Ordered by technical complexity, implementation depth and demonstrated results.</sub>
+<sub>Ordered by technical ambition and project type: digital twins, data engineering, applied software, then foundations.</sub>
 
 <div align="center">
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-wide-spectrum.svg" width="100%" alt="POLARCONNECT — project documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
-<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-spectrum.svg" width="24%" alt="TourInsight — source and documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="24%" alt="Smart Sales Analyzers — source and documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — project documentation"/></a>
-<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="24%" alt="Quiz Game — C++ source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-spectrum.svg" width="32%" alt="TourInsight — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="32%" alt="Smart Sales Analyzers — source and documentation"/></a>
+<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="32%" alt="Quiz Game — C++ source and documentation"/></a>
 </div>
 
 <details open>
@@ -68,8 +68,32 @@ A software-only industrial digital twin prototype with two simulated production 
 
 </details>
 
+<details>
+<summary><b>02 / POLARCONNECT — project details</b></summary>
+
+**Antarctic research station digital twin and decision support**
+
+A prototype for studying resource forecasting, operational risks and predictive maintenance in remote Antarctic research stations.
+
+- **What it explores:** energy, fuel, water, food, environment and station monitoring.
+- **How it helps:** scenario simulation, fault forecasts, root-cause explanations and response comparison.
+- **Technical evidence:** walkthroughs, dashboard images, simulation lab and documentation.
+
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT repository"/></a>
+<a href="https://polar-station-twin.akashbasina02.chatgpt.site"><img src="https://img.shields.io/badge/Open-Demo%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT demo reference"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md"><img src="https://img.shields.io/badge/View-Architecture-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT documentation"/></a>
+
+<details>
+<summary>View the actual project presentation</summary>
+
+[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/POLARCONNECT/main/assets/images/00-polarconnect-presentation-visual.png" width="100%" alt="POLARCONNECT project presentation"/>](https://github.com/akashbasina02-cloud/POLARCONNECT)
+
+</details>
+
+</details>
+
 <details open>
-<summary><b>02 / Software Management System — SQL-only Data Engineering</b></summary>
+<summary><b>03 / Software Management System — SQL-only Data Engineering</b></summary>
 
 **Relational database. Incremental pipelines. Trusted analytics.**
 
@@ -89,7 +113,7 @@ A university DBMS capstone extended into an SQL-only batch data warehouse for so
 </details>
 
 <details>
-<summary><b>03 / TourInsight — project details</b></summary>
+<summary><b>04 / TourInsight — project details</b></summary>
 
 **Smart travel planning, mapping and assistance**
 
@@ -113,7 +137,7 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 </details>
 
 <details>
-<summary><b>04 / Smart Sales Analyzers — project details</b></summary>
+<summary><b>05 / Smart Sales Analyzers — project details</b></summary>
 
 **Python analytics, simulation and business reports**
 
@@ -131,30 +155,6 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 <summary>View actual KPI dashboard</summary>
 
 [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/smart-sales-analyzers-python/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer/outputs/02_kpi_dashboard_overview.png" width="100%" alt="Smart Sales Analyzer KPI dashboard"/>](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python)
-
-</details>
-
-</details>
-
-<details>
-<summary><b>05 / POLARCONNECT — project details</b></summary>
-
-**Antarctic research station digital twin and decision support**
-
-A prototype for studying resource forecasting, operational risks and predictive maintenance in remote Antarctic research stations.
-
-- **What it explores:** energy, fuel, water, food, environment and station monitoring.
-- **How it helps:** scenario simulation, fault forecasts, root-cause explanations and response comparison.
-- **Technical evidence:** walkthroughs, dashboard images, simulation lab and documentation.
-
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT repository"/></a>
-<a href="https://polar-station-twin.akashbasina02.chatgpt.site"><img src="https://img.shields.io/badge/Open-Demo%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT demo reference"/></a>
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md"><img src="https://img.shields.io/badge/View-Architecture-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT documentation"/></a>
-
-<details>
-<summary>View the actual project presentation</summary>
-
-[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/POLARCONNECT/main/assets/images/00-polarconnect-presentation-visual.png" width="100%" alt="POLARCONNECT project presentation"/>](https://github.com/akashbasina02-cloud/POLARCONNECT)
 
 </details>
 
@@ -189,21 +189,30 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 | Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
 | [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
+| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
-| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
+| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
 | [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | **[⭐ 2](https://github.com/akashbasina02-cloud/python-practice/stargazers)** |
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | **[⭐ 2](https://github.com/akashbasina02-cloud/c_program-/stargazers)** |
-| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
 
 **Project stars: 18** · **Profile repository: 2** · **Total earned: 20**
 
 <sub>Verified directly on GitHub, 31 December 2026. Click a star count to view its current GitHub stargazers.</sub>
 
 <details>
-<summary><b>07 / Python Practice — programming foundations</b></summary>
+<summary><b>07 / AutoCAD Basic Drawings — engineering design</b></summary>
+
+Engineering drawings, CAD, projections and dimensioning.
+
+<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/View-Drawings-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AutoCAD drawings"/></a>
+
+</details>
+
+<details>
+<summary><b>08 / Python Practice — programming foundations</b></summary>
 
 Python programming exercises covering loops, functions and data structures.
 
@@ -212,20 +221,11 @@ Python programming exercises covering loops, functions and data structures.
 </details>
 
 <details>
-<summary><b>08 / C Programming — programming foundations</b></summary>
+<summary><b>09 / C Programming — programming foundations</b></summary>
 
 C language fundamentals and practice programs.
 
 <a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="C Programming source code"/></a>
-
-</details>
-
-<details>
-<summary><b>09 / AutoCAD Basic Drawings — engineering design</b></summary>
-
-Engineering drawings, CAD, projections and dimensioning.
-
-<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/View-Drawings-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AutoCAD drawings"/></a>
 
 </details>
 
