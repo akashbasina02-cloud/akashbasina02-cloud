@@ -16,11 +16,16 @@
 
 ## About me
 
-I'm **Basina Akash**, a computer science and data science learner who enjoys turning practical problems into software. My projects explore AI-assisted applications, data analysis, full-stack development and engineering design.
+I'm **Basina Akash**, a computer science and data science learner who enjoys turning practical problems into software. My projects explore AI-assisted applications, data analysis, full-stack development, engineering design and interactive industrial process digital twins.
 
 - **Build:** interactive applications, simulations and analytics tools.
 - **Learn:** programming fundamentals, data structures, software development and testing.
 - **Improve:** document the work, test assumptions and keep refining the result.
+
+**Latest build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
+
+<a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="https://img.shields.io/badge/Try-SafeTwin%20Live-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Launch the public SafeTwin simulation"/></a>
+<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/SafeTwin?style=for-the-badge&label=SafeTwin%20Stars&labelColor=171329&color=FA93BC&logo=github&logoColor=FFFFFF" alt="SafeTwin repository stars"/></a>
 
 > Consistency builds mastery.
 
@@ -31,14 +36,40 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 <summary><h2>Featured work</h2></summary>
 
 <div align="center">
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — source and documentation"/></a>
+<a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-spectrum.svg" width="24%" alt="POLARCONNECT — project documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="tourinsight-spectrum.svg" width="24%" alt="TourInsight — source and documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="24%" alt="Smart Sales Analyzers — source and documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="24%" alt="Quiz Game — C++ source and documentation"/></a>
 </div>
 
+<details open>
+<summary><b>01 / SafeTwin — AI-powered factory-wide process digital twin</b></summary>
+
+**Predict. Simulate. Prevent.**
+
+A software-only industrial digital twin prototype with two simulated production lines: beverage manufacturing and automobile assembly.
+
+- **Interactive visualization:** 20 machine twins, assembled/exploded component inspection, orbit and close station views.
+- **Simulation:** editable virtual conditions, eight guided fault scenarios, production queues, danger highlighting, timeline playback and recovery comparisons.
+- **Machine learning:** trained multiclass logistic regression on 3,600 synthetic samples. Independent synthetic test accuracy: 86.2%; shifted synthetic test accuracy: 63.1%. These are not validated real-world failure predictions.
+- **Technical stack:** JavaScript, WebGL and Canvas, HTML/CSS, Python, NumPy and scikit-learn.
+
+<a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="https://img.shields.io/badge/Launch-Live%20Demo-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Launch live demo"/></a>
+<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View source code"/></a>
+[Model card](https://github.com/akashbasina02-cloud/SafeTwin/blob/main/model-card.json)
+
 <details>
-<summary><b>01 / POLARCONNECT — project details</b></summary>
+<summary>View actual factory and component screenshots</summary>
+
+[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/SafeTwin/main/beverage-factory.jpg" width="48%" alt="Beverage manufacturing simulation"/>](https://akashbasina02-cloud.github.io/SafeTwin/) [<img src="https://raw.githubusercontent.com/akashbasina02-cloud/SafeTwin/main/component-diagnostics.jpg" width="48%" alt="Exploded component view and danger diagnostics"/>](https://github.com/akashbasina02-cloud/SafeTwin)
+
+</details>
+
+</details>
+
+<details>
+<summary><b>02 / POLARCONNECT — project details</b></summary>
 
 **Antarctic research station digital twin and decision support**
 
@@ -60,7 +91,7 @@ A prototype for studying resource forecasting, operational risks and predictive 
 </details>
 
 <details>
-<summary><b>02 / TourInsight — project details</b></summary>
+<summary><b>03 / TourInsight — project details</b></summary>
 
 **Smart travel planning, mapping and assistance**
 
@@ -82,7 +113,7 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 </details>
 
 <details>
-<summary><b>03 / Smart Sales Analyzers — project details</b></summary>
+<summary><b>04 / Smart Sales Analyzers — project details</b></summary>
 
 **Python analytics, simulation and business reports**
 
@@ -104,7 +135,7 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 </details>
 
 <details>
-<summary><b>04 / Quiz Game — C++ application project</b></summary>
+<summary><b>05 / Quiz Game — C++ application project</b></summary>
 
 **Interactive console-based quiz application**
 
@@ -123,12 +154,13 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 
 <a id="project-index"></a>
 <details open>
-<summary><h2>Complete project index · 7 projects</h2></summary>
+<summary><h2>Complete project index · 8 projects</h2></summary>
 
-All seven public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
+All eight public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
 
 | Project | Area | Stack / topic | Stars |
 |---|---|---|---|
+| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | <a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/SafeTwin?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
 | [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/POLARCONNECT?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/TourInsight?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/smart-sales-analyzers-python?style=flat-square&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FA93BC" alt="Stars"/></a> |
@@ -160,16 +192,18 @@ All seven public projects from [this account](https://github.com/akashbasina02-c
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/badge/Matplotlib-1976D2?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="Matplotlib"/></a>
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/MapLibre-3B82F6?style=for-the-badge&logo=maplibre&logoColor=FFFFFF" alt="MapLibre"/></a>
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/OpenStreetMap-69A93A?style=for-the-badge&logo=openstreetmap&logoColor=FFFFFF" alt="OpenStreetMap"/></a>
+<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=FFFFFF" alt="WebGL"/></a>
+<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=FFFFFF" alt="scikit-learn"/></a>
 </div>
 
 | Focus | Demonstrated in my projects |
 |---|---|
 | Programming | Python, C, C++, JavaScript |
 | Web development | React, Vite, Tailwind CSS, Node.js, Express |
-| Data science | pandas, NumPy, Matplotlib, data cleaning, KPIs, reporting |
+| Data science | pandas, NumPy, Matplotlib, data cleaning, KPIs, reporting, supervised ML |
 | Geospatial | MapLibre, OpenStreetMap, route visualization |
 | Quality | Unit tests, documentation, reproducible project outputs |
-| Engineering | AutoCAD, projections, digital-twin concepts |
+| Engineering | AutoCAD, projections, interactive 3D digital twins and process simulation |
 
 </details>
 
@@ -177,9 +211,9 @@ All seven public projects from [this account](https://github.com/akashbasina02-c
 <details open>
 <summary><h2>GitHub in numbers</h2></summary>
 
-<img src="github-metrics-overview.svg" alt="Verified public GitHub repository counts, language distribution, MIT licenses and featured projects" width="100%"/>
+<img src="github-metrics-safetwin.svg" alt="Verified public project repository counts and project categories" width="100%"/>
 
-<sub>These are real public repository counts, not skill ratings or an overall GitHub rank. Primary languages are measured by the seven project repositories on this account; the AutoCAD repo has no language classification. Live stars for this account are displayed below.</sub>
+<sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. Live stars for this account are displayed below.</sub>
 
 ### Live repository stars
 
