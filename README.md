@@ -24,8 +24,25 @@ I'm **Basina Akash**, a computer science and data science learner who enjoys tur
 
 **Latest build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
 
+**Project shortcuts** — explore any project or click its live star badge.
+
+<div align="center">
+
+<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/badge/Project-SafeTwin-16A085?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="SafeTwin repository"/></a> <a href="https://github.com/akashbasina02-cloud/SafeTwin/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/SafeTwin?style=for-the-badge&label=Stars&labelColor=171329&color=16A085&logo=github&logoColor=FFFFFF" alt="SafeTwin live stars"/></a>
+<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/Project-POLARCONNECT-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="POLARCONNECT repository"/></a> <a href="https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/POLARCONNECT?style=for-the-badge&label=Stars&labelColor=171329&color=1594BD&logo=github&logoColor=FFFFFF" alt="POLARCONNECT live stars"/></a>
+<br/>
+<a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/Project-TourInsight-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="TourInsight repository"/></a> <a href="https://github.com/akashbasina02-cloud/TourInsight/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/TourInsight?style=for-the-badge&label=Stars&labelColor=171329&color=7C3AED&logo=github&logoColor=FFFFFF" alt="TourInsight live stars"/></a>
+<a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/badge/Project-Smart%20Sales-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="Smart Sales repository"/></a> <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/smart-sales-analyzers-python?style=for-the-badge&label=Stars&labelColor=171329&color=DB2777&logo=github&logoColor=FFFFFF" alt="Smart Sales live stars"/></a>
+<br/>
+<a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="https://img.shields.io/badge/Project-Quiz%20Game-E04786?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="Quiz Game repository"/></a> <a href="https://github.com/akashbasina02-cloud/Quiz-game/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/Quiz-game?style=for-the-badge&label=Stars&labelColor=171329&color=E04786&logo=github&logoColor=FFFFFF" alt="Quiz Game live stars"/></a>
+<a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/badge/Project-Python%20Practice-3776AB?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="Python Practice repository"/></a> <a href="https://github.com/akashbasina02-cloud/python-practice/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/python-practice?style=for-the-badge&label=Stars&labelColor=171329&color=3776AB&logo=github&logoColor=FFFFFF" alt="Python Practice live stars"/></a>
+<br/>
+<a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/badge/Project-C%20Programming-4565BF?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="C Programming repository"/></a> <a href="https://github.com/akashbasina02-cloud/c_program-/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/c_program-?style=for-the-badge&label=Stars&labelColor=171329&color=4565BF&logo=github&logoColor=FFFFFF" alt="C Programming live stars"/></a>
+<a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/Project-AutoCAD-D34258?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=171329" alt="AutoCAD repository"/></a> <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/AutoCAD-Basic-Drawings?style=for-the-badge&label=Stars&labelColor=171329&color=D34258&logo=github&logoColor=FFFFFF" alt="AutoCAD live stars"/></a>
+
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="https://img.shields.io/badge/Try-SafeTwin%20Live-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Launch the public SafeTwin simulation"/></a>
-<a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/SafeTwin?style=for-the-badge&label=SafeTwin%20Stars&labelColor=171329&color=FA93BC&logo=github&logoColor=FFFFFF" alt="SafeTwin repository stars"/></a>
+
+</div>
 
 > Consistency builds mastery.
 
