@@ -63,14 +63,16 @@ A software-only industrial digital twin prototype with two simulated production 
 
 - **Interactive visualization:** 20 machine twins, assembled/exploded component inspection, orbit and close station views.
 - **Simulation:** editable virtual conditions, eight guided fault scenarios, production queues, danger highlighting, synchronized recovery playback and reproducible baseline/fault/recovery JSON and CSV reports.
-- **Machine learning:** trained multiclass logistic regression on 3,600 synthetic samples. Independent synthetic test accuracy: 86.2%; shifted synthetic test accuracy: 63.1%. These are not validated real-world failure predictions.
+- **Machine learning:** the virtual classifier uses 3,600 synthetic training samples (86.2% held-out, 63.1% shifted accuracy). A separate measured-data research lab uses 2,205 UCI hydraulic rig cycles, 24 features, disjoint equipment-setting groups, and compares three supervised ML algorithms. Logistic regression achieved **98.4% accuracy / 0.984 macro F1** on 313 held-out cycles.
+- **Measured-data evidence:** in-browser model inference, sensor traces, local log-odds and grouped permutation importance, per-class metrics, and an experimental novelty detector (20.8% recall). The laboratory result is not real-world safety validation of the virtual factories.
 - **Verification:** 18 automated checks passed, including deterministic report replay, CSV telemetry, all eight fault scenarios, queue limits, ML inference and UI event wiring. [GitHub Actions](https://github.com/akashbasina02-cloud/SafeTwin/actions/runs/53114537527).
 - **Technical stack:** JavaScript, WebGL and Canvas, HTML/CSS, Python, NumPy and scikit-learn.
 
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="https://img.shields.io/badge/Launch-Live%20Demo-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Launch live demo"/></a>
 <a href="https://github.com/akashbasina02-cloud/SafeTwin"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View source code"/></a>
 <a href="https://github.com/akashbasina02-cloud/SafeTwin/blob/main/verify.test.cjs"><img src="https://img.shields.io/badge/View-Regressions-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View SafeTwin regression tests"/></a>
-[Model card](https://github.com/akashbasina02-cloud/SafeTwin/blob/main/model-card.json)
+<a href="https://akashbasina02-cloud.github.io/SafeTwin/hydraulic-lab.html"><img src="https://img.shields.io/badge/Explore-Real%20sensor%20AI%20lab-E052A9?style=for-the-badge" alt="Open real-data AI research lab"/></a>
+[Virtual model card](https://github.com/akashbasina02-cloud/SafeTwin/blob/main/model-card.json) · [Measured-data training](https://github.com/akashbasina02-cloud/SafeTwin/blob/main/hydraulic_train.py)
 
 <details>
 <summary>View actual factory and component screenshots</summary>
@@ -236,7 +238,7 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 
 | Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
-| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · ML diagnostics | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
+| [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · measured-data ML benchmark | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
