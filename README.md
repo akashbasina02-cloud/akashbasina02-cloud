@@ -34,7 +34,6 @@ I'm **Basina Akash**, a Computer Science & Data Science student focused on **Dat
 |---|---|
 | [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Real public REST API → Python ETL → SQLite snapshot history → verified CSV/JSON and PNG reports; 22 tests, two actual snapshots. |
 | [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | SQL-only star schema, incremental ETL, quarantine and lineage; 4,016 synthetic arrivals, 44 native checks. |
-| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Applied project | Python · REST APIs · SQLite · ETL | **[⭐ 0](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Python cleaning, row-level quality audit and reproducible business analytics; 5,025 synthetic inputs, 4,985 clean rows, 18 tests. |
 
 <sub>These projects are learning and portfolio implementations, not production deployment claims. Each repository includes its source, setup, evidence and known limitations.</sub>
@@ -241,6 +240,7 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
 | [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
 | [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
+| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Applied project | Python · REST APIs · SQLite · ETL | **[⭐ 0](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
 | [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · 8 categories · 27 DWGs | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
