@@ -8,7 +8,7 @@
 <a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my projects"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
-<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 1 January 2027 (IST)"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 2 January 2027 (IST)"/></a>
 
 **[Data engineering](#data-engineering-at-a-glance) · [Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
@@ -32,22 +32,36 @@ I'm **Basina Akash**, a Computer Science & Data Science student focused on **Dat
 
 | Evidence to explore | What it demonstrates |
 |---|---|
-| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Real public REST API → Python ETL → SQLite snapshot history → verified CSV/JSON and PNG reports; 22 tests, two actual snapshots. |
-| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | SQL-only star schema, incremental ETL, quarantine and lineage; 4,016 synthetic arrivals, 44 native checks. |
-| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Python cleaning, row-level quality audit and reproducible business analytics; 5,025 synthetic inputs, 4,985 clean rows, 18 tests. |
+| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Real public REST API → Python ETL → SQLite snapshot history → verified CSV/JSON and PNG reports; 36 CI tests on Python 3.10/3.12, tested installable wheel, period trends and verified SQLite backups. |
+| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | SQL-only star schema, incremental ETL, quarantine and lineage; 4,016 initial synthetic arrivals, 44 prior checks + 24 additional native MySQL checks; SCD2 and one-million-row SQL benchmark. |
+| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Python cleaning, row-level quality audit and reproducible business analytics; 5,025 synthetic inputs, 4,985 clean rows, 28 CI tests; chronological backtest, segmentation and tested wheel. |
 
 <sub>These projects are learning and portfolio implementations, not production deployment claims. Each repository includes its source, setup, evidence and known limitations.</sub>
+
+## Verified releases and engineering evidence
+
+| Project | Versioned release | What to try |
+|---|---|---|
+| SafeTwin | [v3.2.0](https://github.com/akashbasina02-cloud/SafeTwin/releases/tag/v3.2.0) | [Measured sensor replay](https://akashbasina02-cloud.github.io/SafeTwin/hydraulic-lab.html) · [29 CI checks](https://github.com/akashbasina02-cloud/SafeTwin/actions/runs/53182710831) |
+| TourInsight | [v1.1.0](https://github.com/akashbasina02-cloud/TourInsight/releases/tag/v1.1.0) | [Interactive travel planner](https://akashbasina02-cloud.github.io/TourInsight/) · [25 tests](https://github.com/akashbasina02-cloud/TourInsight/actions/runs/53182816598) |
+| POLARCONNECT | [Source and release history](https://github.com/akashbasina02-cloud/POLARCONNECT/releases) | [Live weather and scenario lab](https://akashbasina02-cloud.github.io/POLARCONNECT/) · [18 tests](https://github.com/akashbasina02-cloud/POLARCONNECT/actions/runs/53183247694) |
+| Software Management System | [v2.0.0](https://github.com/akashbasina02-cloud/Software-Management-System/releases/tag/v2.0.0) | SQL-only SCD2, 24 additional native checks, 1M-row benchmark |
+| GitHub Portfolio Analytics | [v1.1.0 + wheel](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/releases/tag/v1.1.0) | [36 tests](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/actions/runs/53182551621) · installable CLI |
+| Smart Sales Analyzers | [v1.1.0 + wheel](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/releases/tag/v1.1.0) | [28 tests](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/actions/runs/53182986426) · temporal forecast and 100K-row benchmark |
+| AutoCAD Basic Drawings | [v1.0.0 archive](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/releases/tag/v1.0.0) | Download 27 native DWGs and previews with a checksum index |
+
+<sub>Results report the exact tested datasets and environments, not production reliability, independent customer adoption or external hiring ratings.</sub>
 
 <a id="featured-work"></a>
 <details open>
 <summary><h2>Featured work</h2></summary>
 
-<sub>Featured projects ordered by portfolio priority, followed by engineering design and programming foundations. Repository documentation and execution evidence refreshed 1 January 2027 (IST). GitHub Actions verification passed for eight repositories; the SQL-only warehouse and CAD files have separate native and integrity checks.</sub>
+<sub>Featured projects ordered by portfolio priority, followed by engineering design and programming foundations. Repository documentation and execution evidence refreshed 2 January 2027 (IST). GitHub Actions verification passed for eight repositories; the SQL-only warehouse and CAD files have separate native and integrity checks.</sub>
 
 <div align="center">
-<a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
+<a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.2 — launch the live factory digital twin"/></a>
 <a href="https://akashbasina02-cloud.github.io/TourInsight/"><img src="tourinsight-wide-spectrum.svg" width="100%" alt="TourInsight — launch the GitHub Pages travel planner"/></a>
-<a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-verified-spectrum.svg" width="100%" alt="POLARCONNECT — runnable scenario lab and documented prototype"/></a>
+<a href="https://akashbasina02-cloud.github.io/POLARCONNECT/"><img src="polarconnect-verified-spectrum.svg" width="100%" alt="POLARCONNECT — live scenario lab with historical temperature evidence"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-verified-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
 <a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="portfolio-analytics-spectrum.svg" width="100%" alt="GitHub Portfolio Analytics — Python-only real API data pipeline"/></a>
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="49%" alt="Smart Sales Analyzers — source and documentation"/></a>
@@ -64,8 +78,8 @@ A software-only industrial digital twin prototype with two simulated production 
 - **Interactive visualization:** 20 machine twins, assembled/exploded component inspection, orbit and close station views.
 - **Simulation:** editable virtual conditions, eight guided fault scenarios, production queues, danger highlighting, synchronized recovery playback and reproducible baseline/fault/recovery JSON and CSV reports.
 - **Machine learning:** the virtual classifier uses 3,600 synthetic training samples (86.2% held-out, 63.1% shifted accuracy). A separate measured-data research lab uses 2,205 UCI hydraulic rig cycles, 24 features, disjoint equipment-setting groups, and compares three supervised ML algorithms. Logistic regression achieved **98.4% accuracy / 0.984 macro F1** on 313 held-out cycles.
-- **Measured-data evidence:** in-browser model inference, sensor traces, local log-odds and grouped permutation importance, per-class metrics, and an experimental novelty detector (20.8% recall). The laboratory result is not real-world safety validation of the virtual factories.
-- **Verification:** 18 automated checks passed, including deterministic report replay, CSV telemetry, all eight fault scenarios, queue limits, ML inference and UI event wiring. [GitHub Actions](https://github.com/akashbasina02-cloud/SafeTwin/actions/runs/53114537527).
+- **Measured-data evidence:** synchronized playback of 12 held-out 60-second cycles across six measured channels, in-browser model inference, local log-odds and grouped permutation importance, per-class metrics, and an experimental novelty detector (20.8% recall). The laboratory result is not real-world safety validation of the virtual factories.
+- **Verification:** 26 Node.js regression tests and three Chromium browser tests passed, including WebGL and forced Canvas fallback, measured six-sensor replay, virtual fault scenarios and report replay. [GitHub Actions](https://github.com/akashbasina02-cloud/SafeTwin/actions/runs/53182710831) · [Stable v3.2.0 release](https://github.com/akashbasina02-cloud/SafeTwin/releases/tag/v3.2.0).
 - **Technical stack:** JavaScript, WebGL and Canvas, HTML/CSS, Python, NumPy and scikit-learn.
 
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="https://img.shields.io/badge/Launch-Live%20Demo-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="Launch live demo"/></a>
@@ -90,9 +104,9 @@ A software-only industrial digital twin prototype with two simulated production 
 
 A full-stack travel-planning prototype documented as a Smart India Hackathon project. It combines personalized itineraries, budget planning, mapping and travel safety.
 
-- **Features:** travel planning, maps, weather, nearby essentials, guides and offline information.
+- **Features:** travel planning, maps, weather, nearby essentials, guides and offline information, three-tier budget scenario comparison and advisory coordinate-based route optimization.
 - **Implementation:** React, Vite, Tailwind CSS, Node.js, Express, MapLibre and optional Gemini assistance.
-- **Verification:** 20 tests, strict lint and both production builds passed; HTTP tests cover concurrent authenticated writes, rollback, private trip isolation and corrupt-store preservation. [GitHub Actions](https://github.com/akashbasina02-cloud/TourInsight/actions/workflows/pages-demo.yml).
+- **Verification:** 25 tests, strict lint and both production builds passed; HTTP tests cover concurrent authenticated writes, rollback, private trip isolation and corrupt-store preservation. [GitHub Actions](https://github.com/akashbasina02-cloud/TourInsight/actions/runs/53182816598).
 - **Live demo:** original travel-photo hero and editorial styling, 177 bundled geographic country boundaries with a clickable map fallback, ten credited destination photographs, editable itineraries, budget, approximate routes, local trip dashboard and downloadable plan/calendar. Optional public providers are best-effort; real account services remain in the separate full-stack source.
 
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight source code"/></a>
@@ -117,12 +131,13 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 A prototype for studying resource forecasting, operational risks and predictive maintenance in remote Antarctic research stations.
 
 - **What it explores:** energy, fuel, water, food, environment and station monitoring.
-- **Runnable starter:** React/Vite scenario lab connected to the Express API, two synthetic station profiles, daily resource forecasts, validated inputs, baseline/candidate comparison, reserve risk transitions and CSV exports.
-- **Verification:** production build, 12 backend and two frontend tests, and actual HTTP comparison smoke checks passed. [GitHub Actions](https://github.com/akashbasina02-cloud/POLARCONNECT/actions/runs/53115067512).
-- **Scope:** the separately archived original 3D prototype screenshots and concepts are preserved; original 3D website source and real station data are not available in this repository.
+- **Scenario lab:** React/Vite and Express, two synthetic station profiles, daily resource forecasts, validated inputs, baseline/candidate comparison, reserve risk transitions and CSV exports; a separately deployed guest mode works without a backend.
+- **Measured research:** 2,684 quality-filtered historical daily mean temperatures from two NOAA GHCN-Daily Antarctic stations. A next-day temperature forecast benchmark used chronological splits (2022–23 train, 2024 validation, 2025 test), reporting 1.86°C and 2.31°C held-out MAE respectively. The weather values can be transferred explicitly into the synthetic station scenario.
+- **Verification:** 12 backend and six frontend tests, production builds and live demo interaction passed. [GitHub Actions](https://github.com/akashbasina02-cloud/POLARCONNECT/actions/runs/53183247694).
+- **Scope:** the separately archived original 3D prototype screenshots and concepts are preserved; original 3D website source is not available. Measured public weather is distinct from synthetic resource forecasts; no real station telemetry, physical geometry validation or operational prediction is claimed.
 
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT repository"/></a>
-<a href="https://polar-station-twin.akashbasina02.chatgpt.site"><img src="https://img.shields.io/badge/Open-Prototype%20Reference-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT archived prototype reference (not verified live)"/></a>
+<a href="https://akashbasina02-cloud.github.io/POLARCONNECT/"><img src="https://img.shields.io/badge/Launch-Live%20Demo-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="POLARCONNECT live weather and scenario lab"/></a>
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/docs/HOW_POLARCONNECT_WORKS.md"><img src="https://img.shields.io/badge/View-Architecture-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="POLARCONNECT documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT/blob/main/backend/test/simulation.test.js"><img src="https://img.shields.io/badge/View-Regression%20Tests-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View POLARCONNECT tests"/></a>
 
@@ -144,9 +159,10 @@ A university DBMS capstone extended into an SQL-only batch data warehouse for so
 
 - **Database:** six relational tables, keys and constraints, CRUD, views and license expiry reporting.
 - **Data engineering:** star schema, incremental watermark, deduplication, late-arrival handling, versioned corrections, quality quarantine, ETL audit reconciliation and per-arrival lineage.
-- **Analytics:** CTEs, window functions, ranking, cumulative trends, indexes and EXPLAIN query plans.
+- **Analytics:** CTEs, window functions, ranking, cumulative trends, SCD Type 2 history with effective-date joins, stored-procedure transactional ETL with rollback, late-arrival attribution and query-plan comparison.
 - **Evidence:** 4,016 synthetic raw arrivals, 4,001 unique facts and 44 verified native MySQL checks (36 positive assertions in the new isolated initialization test plus eight earlier expected constraint rejections). All 4,016 source arrivals reconcile to the persistent disposition ledger; deliberate lineage corruption was detected.
-- **Technical stack:** 14 SQL implementation and validation files · MySQL 8 · no non-SQL scripts.
+- **Advanced verification:** 24 additional native MySQL 8.0.46 checks (22 advanced assertions + two benchmark assertions) passed on an isolated native initialization run, including a separate one-million-row synthetic benchmark and EXPLAIN ANALYZE before/after an index. Multi-session concurrency and elapsed timing unverified. [Stable v2.0.0 release](https://github.com/akashbasina02-cloud/Software-Management-System/releases/tag/v2.0.0).
+- **Technical stack:** 18 SQL implementation and validation files · MySQL 8 · no non-SQL scripts.
 
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Software Management System repository"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System/blob/main/09_incremental_etl.sql"><img src="https://img.shields.io/badge/View-ETL%20Pipeline-16A085?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="View SQL ETL pipeline"/></a>
@@ -164,13 +180,13 @@ A read-only Python data engineering integration that collects real public GitHub
 
 - **Extract:** paginated GitHub REST API collection for repositories, stars, forks, sampled pull requests and workflow results; bounded retry and quota handling.
 - **Transform and load:** validation, duplicate protection, atomic transaction, SQLite primary/foreign keys and historical comparisons by stable repository ID.
-- **Reports:** Python-generated Matplotlib dashboard, CSV/JSON exports, six quality reconciliation checks and independent SHA-256 manifest verification.
-- **Verification:** two actual API snapshots before repository publication; 22 local automated tests and [GitHub Actions](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/actions/runs/53128679492) passed on Python 3.10 and 3.12. Hosted collection is on-demand; local history accumulates when the same SQLite database is retained.
+- **Reports:** Python-generated charts, CSV/JSON exports, six quality reconciliation checks and independent SHA-256 manifest verification; observed weekly/monthly/yearly trends, timestamped account comparison and verified SQLite backups.
+- **Verification:** two actual API snapshots before repository publication; 36 automated tests passed on Python 3.10 and 3.12. Installable wheel and all three installed CLI entry points tested in isolation. [GitHub Actions](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/actions/runs/53182551621) · [Stable v1.1.0 wheel and release](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/releases/tag/v1.1.0). Hosted collection remains on-demand; local history accumulates when the same SQLite database is retained.
 - **Result:** official GitHub Developer Program membership was confirmed for this genuine API integration. The official membership is displayed under Highlights on this profile.
   
 <a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Portfolio Analytics repository"/></a>
 <a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/pipeline.py"><img src="https://img.shields.io/badge/View-Python%20ETL-16A085?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="View Python ETL"/></a>
-<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/test_pipeline.py"><img src="https://img.shields.io/badge/View-22%20Tests-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View regression tests"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/test_pipeline.py"><img src="https://img.shields.io/badge/View-Tests-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View regression tests"/></a>
 <a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/sample-summary.json"><img src="https://img.shields.io/badge/View-Sample%20Metrics-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Sample public API metrics"/></a>
 
 <details>
@@ -191,9 +207,9 @@ A read-only Python data engineering integration that collects real public GitHub
 
 A Python-only retail analytics toolkit documented as a CSE Data Science project, transforming raw data into KPIs, charts, what-if scenarios and an HTML report.
 
-- **Features:** cleaning, dynamic filters, revenue breakdowns and natural-language Q&A.
+- **Features:** cleaning, dynamic filters, revenue breakdowns and rule-based Q&A; reusable CSV/XLSX ingestion, chronological sales forecast backtest, anomaly triage and product ABC segmentation.
 - **Implementation:** pandas, NumPy, Matplotlib, ipywidgets and unittest.
-- **Verification:** 18 tests passed, including CLI and report integrity; 5,025 synthetic input rows → 4,985 cleaned. Row-level quality audits, isolated outputs and SHA-256 run manifests make the exported artifacts reproducible. [GitHub Actions](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/actions/runs/53114831374).
+- **Verification:** 28 tests passed, including CLI and report integrity; 5,025 synthetic inputs → 4,985 cleaned. Temporal holdout WAPE 10.61% on three months of synthetic sales; 100,000-row synthetic smoke benchmark completed in 14.03s on the test environment. Tested installable Python wheel, row-level quality audits and SHA-256 run manifests. [GitHub Actions](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/actions/runs/53182986426) · [Stable v1.1.0 release](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/releases/tag/v1.1.0).
 
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Smart Sales repository"/></a>
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/tree/main/smart-sales-analyzer%20%281%29/smart-sales-analyzer"><img src="https://img.shields.io/badge/View-Code%20and%20Docs-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Smart Sales code and documentation"/></a>
@@ -216,9 +232,9 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 
 A C++ project that presents multiple-choice questions, accepts answers, calculates scores and displays final results. Players can restart and play again.
 
-- **Features:** multiple-choice questions, answer input, score tracking, missed-answer review, session history and replay.
+- **Features:** multiple-choice questions, answer input, score tracking, missed-answer review, session history and replay, optional five-question drill, seeded shuffle, elapsed time and opt-in local leaderboard.
 - **Implementation:** C++17 OOP console application, line-based input validation and graceful EOF handling.
-- **Verification:** strict C++17 compilation and seven regression groups passed, including scoring, missed-answer review, session history, replay/reset and EOF. [GitHub Actions](https://github.com/akashbasina02-cloud/Quiz-game/actions/runs/53114608958).
+- **Verification:** strict C++17 compilation and ten regression groups passed, including scoring, missed-answer review, session history, replay/reset, seeded order, opt-in persistent history and EOF. [GitHub Actions](https://github.com/akashbasina02-cloud/Quiz-game/actions/runs/53183265087).
 
 <a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Quiz Game source code"/></a>
 <a href="https://github.com/akashbasina02-cloud/Quiz-game/blob/main/Cpp-Quiz-Game/Cpp-Quiz-Game/README.md"><img src="https://img.shields.io/badge/View-How%20to%20Run-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Quiz Game run instructions"/></a>
@@ -240,23 +256,23 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 |---|---|---|---|
 | [SafeTwin](https://github.com/akashbasina02-cloud/SafeTwin) | Applied project | Digital twin · 3D simulation · measured-data ML benchmark | **[⭐ 3](https://github.com/akashbasina02-cloud/SafeTwin/stargazers)** |
 | [TourInsight](https://github.com/akashbasina02-cloud/TourInsight) | Applied project | React · Node.js · Maps | **[⭐ 2](https://github.com/akashbasina02-cloud/TourInsight/stargazers)** |
-| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Monitoring · Simulation | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
-| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
-| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Applied project | Python · REST APIs · SQLite · ETL | **[⭐ 0](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/stargazers)** |
-| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
-| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
+| [POLARCONNECT](https://github.com/akashbasina02-cloud/POLARCONNECT) | Applied project | Digital twin · Scenario simulation · NOAA weather benchmark | **[⭐ 2](https://github.com/akashbasina02-cloud/POLARCONNECT/stargazers)** |
+| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · SCD2 | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
+| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Applied project | Python · REST APIs · SQLite · ETL · CLI | **[⭐ 0](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/stargazers)** |
+| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Forecasting · Segmentation · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
+| [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and local leaderboard | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
 | [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · 8 categories · 27 DWGs | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
 | [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | **[⭐ 2](https://github.com/akashbasina02-cloud/python-practice/stargazers)** |
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | **[⭐ 2](https://github.com/akashbasina02-cloud/c_program-/stargazers)** |
 
 **Project stars: 18** · **Profile repository: 2** · **Total earned: 20**
 
-<sub>Verified directly on GitHub, 1 January 2027 (IST). Click a star count to view its current GitHub stargazers.</sub>
+<sub>Verified directly on GitHub, 2 January 2027 (IST). Click a star count to view its current GitHub stargazers.</sub>
 
 <details>
 <summary><b>08 / AutoCAD Basic Drawings — engineering design</b></summary>
 
-27 unique native AutoCAD DWG coursework files organized into eight original drawing-category branches: engineering curves, point and line projections, inclined lines, polygonal plates, solid projections, surface developments and orthographic views. All 27 Git blob hashes and embedded drawing previews verified; the main README is a complete catalog with direct links to every original drawing. Full geometry is not independently validated.
+27 unique native AutoCAD DWG coursework files organized into eight original drawing-category branches: engineering curves, point and line projections, inclined lines, polygonal plates, solid projections, surface developments and orthographic views. All 27 Git blob hashes and embedded drawing previews verified; the main README is a complete catalog. [Offline drawing collection and CSV index](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/releases/tag/v1.0.0) have all 27 original DWGs and previews with checked SHA-256 signatures. Full geometry is not independently validated.
 
 <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/View-Drawings-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AutoCAD drawings"/></a>
 
@@ -267,7 +283,7 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 <details>
 <summary><b>09 / Python Practice — programming foundations</b></summary>
 
-403 learning files covering loops, functions, algorithms and data structures; seven curated regression groups on seven original files passed, including standalone and judge-style examples. [GitHub Actions](https://github.com/akashbasina02-cloud/python-practice/actions/runs/53114659350). Not an exhaustive verified solved-problem count.
+403 learning files covering loops, functions, algorithms and data structures; 14 curated regression groups on 14 original files passed, including standalone and judge-style examples with independent reference implementations for DP. [GitHub Actions](https://github.com/akashbasina02-cloud/python-practice/actions/runs/53182755275) · [Complete exercise index](https://github.com/akashbasina02-cloud/python-practice/blob/main/EXERCISE_INDEX.md). Not an exhaustive verified solved-problem count.
 
 <a href="https://github.com/akashbasina02-cloud/python-practice"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Python Practice source code"/></a>
 
@@ -276,7 +292,7 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 <details>
 <summary><b>10 / C Programming — programming foundations</b></summary>
 
-255 learning files covering C fundamentals, arrays, strings and matrices; seven original programs compiled under strict C11 flags and 16 behavioral checks passed. [GitHub Actions](https://github.com/akashbasina02-cloud/c_program-/actions/runs/53114704689). Not an exhaustive verified solved-problem count.
+255 learning files covering C fundamentals, arrays, strings and matrices; 12 original programs compiled under strict C11 flags and 27 behavioral checks passed; all 27 also passed locally with UBSan. [GitHub Actions](https://github.com/akashbasina02-cloud/c_program-/actions/runs/53182976360) · [Complete exercise index](https://github.com/akashbasina02-cloud/c_program-/blob/c/EXERCISE_INDEX.md). Not an exhaustive verified solved-problem count.
 
 <a href="https://github.com/akashbasina02-cloud/c_program-"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="C Programming source code"/></a>
 
@@ -319,9 +335,9 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 | Programming | Python, C, C++, JavaScript |
 | Web development | React, Vite, Tailwind CSS, Node.js, Express |
 | Data science | pandas, NumPy, Matplotlib, data cleaning, KPIs, reporting, supervised ML |
-| Data engineering | Python ETL, REST API ingestion, SQLite, SQL, MySQL, relational modeling, star schema, incremental loads, data quality, window functions |
+| Data engineering | Python ETL, REST API ingestion, SQLite, SQL, MySQL, relational modeling, star schema, SCD2, incremental loads, data quality, window functions |
 | Geospatial | MapLibre, OpenStreetMap, route visualization |
-| Quality | Unit and HTTP integration tests, GitHub Actions, SQL lineage, artifact integrity, reproducible outputs |
+| Quality | Unit, HTTP and Chromium integration tests, GitHub Actions, SQL lineage, artifact integrity, installable wheels, versioned releases |
 | Engineering | AutoCAD, projections, interactive 3D digital twins and process simulation |
 
 </details>
@@ -336,9 +352,9 @@ All ten public projects from [this account](https://github.com/akashbasina02-clo
 
 ### GitHub repository stars
 
-**20 total earned stars** · Verified 1 January 2027 (IST) (18 across 10 projects + 2 on this profile repository).
+**20 total earned stars** · Verified 2 January 2027 (IST) (18 across 10 projects + 2 on this profile repository).
 
-<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 1 January 2027 (IST)"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 2 January 2027 (IST)"/></a>
 <a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
 
 <sub>Project counts and the account-wide total are verified snapshots dated above. GitHub's native Stars tab counts repositories starred by this user, not stars earned.</sub>
