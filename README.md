@@ -79,8 +79,8 @@ A full-stack travel-planning prototype documented as a Smart India Hackathon pro
 
 - **Features:** travel planning, maps, weather, nearby essentials, guides and offline information.
 - **Implementation:** React, Vite, Tailwind CSS, Node.js, Express, MapLibre and optional Gemini assistance.
-- **Verification:** 15 tests, strict lint and both production builds passed; HTTP tests cover concurrent authenticated writes, rollback, private trip isolation and corrupt-store preservation. [GitHub Actions](https://github.com/akashbasina02-cloud/TourInsight/actions/runs/53115397548).
-- **Live demo:** account-free browser-local planning, editable itinerary, budget, schematic route, downloadable plan and calendar. Live geographic maps, provider services and account flows remain in the separate full-stack source.
+- **Verification:** 20 tests, strict lint and both production builds passed; HTTP tests cover concurrent authenticated writes, rollback, private trip isolation and corrupt-store preservation. [GitHub Actions](https://github.com/akashbasina02-cloud/TourInsight/actions/workflows/pages-demo.yml).
+- **Live demo:** original travel-photo hero and editorial styling, 177 bundled geographic country boundaries with a clickable map fallback, ten credited destination photographs, editable itineraries, budget, approximate routes, local trip dashboard and downloadable plan/calendar. Optional public providers are best-effort; real account services remain in the separate full-stack source.
 
 <a href="https://github.com/akashbasina02-cloud/TourInsight"><img src="https://img.shields.io/badge/View-Source%20Code-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="TourInsight source code"/></a>
 <a href="https://akashbasina02-cloud.github.io/TourInsight/"><img src="https://img.shields.io/badge/Launch-Live%20Demo-16A085?style=for-the-badge&logo=githubpages&logoColor=FFFFFF" alt="TourInsight GitHub Pages live demo"/></a>
@@ -202,7 +202,7 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 | [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | Applied project | SQL · Warehouse · Incremental ETL · Analytics | **[⭐ 1](https://github.com/akashbasina02-cloud/Software-Management-System/stargazers)** |
 | [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Applied project | Python · Data analysis · Reporting | **[⭐ 2](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python/stargazers)** |
 | [Quiz Game](https://github.com/akashbasina02-cloud/Quiz-game) | Applied project | C++ · Interactive quiz · Scoring and replay | **[⭐ 2](https://github.com/akashbasina02-cloud/Quiz-game/stargazers)** |
-| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · Projections · Dimensioning | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
+| [AutoCAD Basic Drawings](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings) | Engineering design | CAD · 8 categories · 27 DWGs | **[⭐ 2](https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings/stargazers)** |
 | [Python Practice](https://github.com/akashbasina02-cloud/python-practice) | Programming | Loops · Functions · Data structures | **[⭐ 2](https://github.com/akashbasina02-cloud/python-practice/stargazers)** |
 | [C Programming](https://github.com/akashbasina02-cloud/c_program-) | Programming | C language fundamentals | **[⭐ 2](https://github.com/akashbasina02-cloud/c_program-/stargazers)** |
 
@@ -213,7 +213,7 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 <details>
 <summary><b>07 / AutoCAD Basic Drawings — engineering design</b></summary>
 
-Two native AutoCAD 2018–2020 DWG orthographic projection coursework drawings. Embedded PNG previews extracted directly from the source files, four file integrity checksums verified and an inspection guide included. Full geometry is not independently validated.
+27 unique native AutoCAD DWG coursework files organized into eight original drawing-category branches: engineering curves, point and line projections, inclined lines, polygonal plates, solid projections, surface developments and orthographic views. All 27 Git blob hashes and embedded drawing previews verified; the main README is a complete catalog with direct links to every original drawing. Full geometry is not independently validated.
 
 <a href="https://github.com/akashbasina02-cloud/AutoCAD-Basic-Drawings"><img src="https://img.shields.io/badge/View-Drawings-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="AutoCAD drawings"/></a>
 
