@@ -3,42 +3,54 @@
 <a href="https://github.com/akashbasina02-cloud"><img src="hero-spectrum.svg" width="100%" alt="Basina Akash — developer portfolio"/></a>
 
 <!-- Animated text powered by DenverCoder1's Readme Typing SVG: https://github.com/DenverCoder1/readme-typing-svg -->
-<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=FA93BC&background=171329&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Data%20Engineering;Building%20SQL%20pipelines%20and%20analytics;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Data Engineering; building SQL pipelines and analytics; consistency builds mastery"/></a>
+<a href="https://github.com/akashbasina02-cloud?tab=repositories"><img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=25&duration=3000&pause=1100&color=FA93BC&background=171329&center=true&vCenter=true&width=850&height=56&lines=Data%20Science%20%26%20Data%20Engineering;Building%20reliable%20ETL%20pipelines;Exploring%20code%2C%20data%20and%20engineering;Consistency%20builds%20mastery." width="85%" alt="Data Science and Data Engineering; building SQL pipelines and analytics; consistency builds mastery"/></a>
 
 <a href="https://github.com/akashbasina02-cloud"><img src="https://img.shields.io/badge/GitHub-Projects-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Explore my projects"/></a>
 <a href="https://www.linkedin.com/in/akash-basina-4b3346393?"><img src="https://img.shields.io/badge/LinkedIn-Connect-087E9A?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="Connect on LinkedIn"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=followers"><img src="https://img.shields.io/github/followers/akashbasina02-cloud?style=for-the-badge&label=Follow&labelColor=171329&color=16A085&logo=github&logoColor=5AE2B5" alt="GitHub followers"/></a>
 <a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 1 January 2027 (IST)"/></a>
 
-**[Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
+**[Data engineering](#data-engineering-at-a-glance) · [Projects](#featured-work) · [Skills](#skills-and-tools) · [Activity](#github-in-numbers) · [Connect](#connect)**
 
 </div>
 
 ## About me
 
-I'm **Basina Akash**, a computer science and data science student aspiring to work in data engineering, who enjoys turning practical problems into reliable software. My projects explore AI-assisted applications, data analysis, SQL data engineering, full-stack development, engineering design and interactive industrial process digital twins.
+I'm **Basina Akash**, a Computer Science & Data Science student focused on **Data Engineering**. I build practical data pipelines and analytics systems with Python and SQL, and explore full-stack applications, machine learning and interactive digital twins.
 
-- **Build:** interactive applications, simulations and analytics tools.
-- **Learn:** programming fundamentals, data structures, software development and testing.
-- **Improve:** document the work, test assumptions and keep refining the result.
+**What I care about:** repeatable ingestion, reliable data models, transparent validation and clear visual storytelling. I document the implementation, run tests and make project limitations explicit.
 
-**Featured build: [SafeTwin 3.1](https://github.com/akashbasina02-cloud/SafeTwin)** — an interactive factory-wide process digital twin featuring beverage manufacturing and automobile assembly, editable 3D components, virtual production failures, recovery scenarios and a trained synthetic-data ML classifier.
+**GitHub recognition:** [Developer Program Member](https://github.com/akashbasina02-cloud) · [Pull Shark & Quickdraw](https://github.com/akashbasina02-cloud?tab=achievements). These are GitHub-issued recognition, not professional certifications.
 
 > Consistency builds mastery.
 
 <sub>Click any section title to expand or collapse it. Project cards and technology badges are clickable.</sub>
 
+## Data engineering at a glance
+
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="data-engineering-spectrum.svg" width="100%" alt="Data engineering portfolio: real API ingestion, relational modeling, audit and visualization"/></a>
+
+| Evidence to explore | What it demonstrates |
+|---|---|
+| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Real public REST API → Python ETL → SQLite snapshot history → verified CSV/JSON and PNG reports; 22 tests, two actual snapshots. |
+| [Software Management System](https://github.com/akashbasina02-cloud/Software-Management-System) | SQL-only star schema, incremental ETL, quarantine and lineage; 4,016 synthetic arrivals, 44 native checks. |
+| [GitHub Portfolio Analytics](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics) | Applied project | Python · REST APIs · SQLite · ETL | **[⭐ 0](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/stargazers)** |
+| [Smart Sales Analyzers](https://github.com/akashbasina02-cloud/smart-sales-analyzers-python) | Python cleaning, row-level quality audit and reproducible business analytics; 5,025 synthetic inputs, 4,985 clean rows, 18 tests. |
+
+<sub>These projects are learning and portfolio implementations, not production deployment claims. Each repository includes its source, setup, evidence and known limitations.</sub>
+
 <a id="featured-work"></a>
 <details open>
 <summary><h2>Featured work</h2></summary>
 
-<sub>Featured projects ordered by portfolio priority, followed by engineering design and programming foundations. Repository documentation and execution evidence refreshed 1 January 2027 (IST). GitHub Actions verification passed for seven repositories; the SQL-only warehouse and CAD files have separate native and integrity checks.</sub>
+<sub>Featured projects ordered by portfolio priority, followed by engineering design and programming foundations. Repository documentation and execution evidence refreshed 1 January 2027 (IST). GitHub Actions verification passed for eight repositories; the SQL-only warehouse and CAD files have separate native and integrity checks.</sub>
 
 <div align="center">
 <a href="https://akashbasina02-cloud.github.io/SafeTwin/"><img src="safetwin-spectrum.svg" width="100%" alt="SafeTwin 3.1 — launch the live factory digital twin"/></a>
 <a href="https://akashbasina02-cloud.github.io/TourInsight/"><img src="tourinsight-wide-spectrum.svg" width="100%" alt="TourInsight — launch the GitHub Pages travel planner"/></a>
 <a href="https://github.com/akashbasina02-cloud/POLARCONNECT"><img src="polarconnect-verified-spectrum.svg" width="100%" alt="POLARCONNECT — runnable scenario lab and documented prototype"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="sql-engineering-verified-spectrum.svg" width="100%" alt="Software Management System — SQL-only data engineering pipeline"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="portfolio-analytics-spectrum.svg" width="100%" alt="GitHub Portfolio Analytics — Python-only real API data pipeline"/></a>
 <a href="https://github.com/akashbasina02-cloud/smart-sales-analyzers-python"><img src="sales-spectrum.svg" width="49%" alt="Smart Sales Analyzers — source and documentation"/></a>
 <a href="https://github.com/akashbasina02-cloud/Quiz-game"><img src="quiz-spectrum.svg" width="49%" alt="Quiz Game — C++ source and documentation"/></a>
 </div>
@@ -142,8 +154,37 @@ A university DBMS capstone extended into an SQL-only batch data warehouse for so
 
 </details>
 
+<details open>
+<summary><b>05 / GitHub Portfolio Analytics — Python real-data ETL</b></summary>
+
+**Live public API data. Historical snapshots. Reproducible reporting.**
+
+A read-only Python data engineering integration that collects real public GitHub account metrics and stores point-in-time observations in a SQLite warehouse.
+
+- **Extract:** paginated GitHub REST API collection for repositories, stars, forks, sampled pull requests and workflow results; bounded retry and quota handling.
+- **Transform and load:** validation, duplicate protection, atomic transaction, SQLite primary/foreign keys and historical comparisons by stable repository ID.
+- **Reports:** Python-generated Matplotlib dashboard, CSV/JSON exports, six quality reconciliation checks and independent SHA-256 manifest verification.
+- **Verification:** two actual API snapshots before repository publication; 22 local automated tests and [GitHub Actions](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/actions/runs/53128679492) passed on Python 3.10 and 3.12. Hosted collection is on-demand; local history accumulates when the same SQLite database is retained.
+- **Result:** official GitHub Developer Program membership was confirmed for this genuine API integration. The official membership is displayed under Highlights on this profile.
+  
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="https://img.shields.io/badge/View-Repository-7C3AED?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub Portfolio Analytics repository"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/pipeline.py"><img src="https://img.shields.io/badge/View-Python%20ETL-16A085?style=for-the-badge&logo=python&logoColor=FFFFFF" alt="View Python ETL"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/test_pipeline.py"><img src="https://img.shields.io/badge/View-22%20Tests-DB2777?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View regression tests"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/blob/main/sample-summary.json"><img src="https://img.shields.io/badge/View-Sample%20Metrics-1594BD?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Sample public API metrics"/></a>
+
 <details>
-<summary><b>05 / Smart Sales Analyzers — project details</b></summary>
+<summary>View the actual Python-generated dashboard</summary>
+
+[<img src="https://raw.githubusercontent.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/main/sample-dashboard.png" width="100%" alt="Real public GitHub portfolio snapshot dashboard"/>](https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics)
+
+<sub>Sample captured before this project was published; the snapshot shows ten public repositories and 20 stars at the recorded time, not today's live repository count.</sub>
+
+</details>
+
+</details>
+
+<details>
+<summary><b>06 / Smart Sales Analyzers — project details</b></summary>
 
 **Python analytics, simulation and business reports**
 
@@ -168,7 +209,7 @@ A Python-only retail analytics toolkit documented as a CSE Data Science project,
 </details>
 
 <details>
-<summary><b>06 / Quiz Game — C++ application project</b></summary>
+<summary><b>07 / Quiz Game — C++ application project</b></summary>
 
 **Interactive console-based quiz application**
 
@@ -190,9 +231,9 @@ A C++ project that presents multiple-choice questions, accepts answers, calculat
 
 <a id="project-index"></a>
 <details open>
-<summary><h2>Complete project index · 9 projects</h2></summary>
+<summary><h2>Complete project index · 10 projects</h2></summary>
 
-All nine public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
+All ten public projects from [this account](https://github.com/akashbasina02-cloud), organized by focus.
 
 | Project | Area | Stack / topic | ⭐ Earned stars |
 |---|---|---|---|
@@ -211,7 +252,7 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 <sub>Verified directly on GitHub, 1 January 2027 (IST). Click a star count to view its current GitHub stargazers.</sub>
 
 <details>
-<summary><b>07 / AutoCAD Basic Drawings — engineering design</b></summary>
+<summary><b>08 / AutoCAD Basic Drawings — engineering design</b></summary>
 
 27 unique native AutoCAD DWG coursework files organized into eight original drawing-category branches: engineering curves, point and line projections, inclined lines, polygonal plates, solid projections, surface developments and orthographic views. All 27 Git blob hashes and embedded drawing previews verified; the main README is a complete catalog with direct links to every original drawing. Full geometry is not independently validated.
 
@@ -222,7 +263,7 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 </details>
 
 <details>
-<summary><b>08 / Python Practice — programming foundations</b></summary>
+<summary><b>09 / Python Practice — programming foundations</b></summary>
 
 403 learning files covering loops, functions, algorithms and data structures; seven curated regression groups on seven original files passed, including standalone and judge-style examples. [GitHub Actions](https://github.com/akashbasina02-cloud/python-practice/actions/runs/53114659350). Not an exhaustive verified solved-problem count.
 
@@ -231,7 +272,7 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 </details>
 
 <details>
-<summary><b>09 / C Programming — programming foundations</b></summary>
+<summary><b>10 / C Programming — programming foundations</b></summary>
 
 255 learning files covering C fundamentals, arrays, strings and matrices; seven original programs compiled under strict C11 flags and 16 behavioral checks passed. [GitHub Actions](https://github.com/akashbasina02-cloud/c_program-/actions/runs/53114704689). Not an exhaustive verified solved-problem count.
 
@@ -249,6 +290,9 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/SQL-DB2777?style=for-the-badge" alt="SQL"/></a>
 <a href="https://github.com/akashbasina02-cloud/Software-Management-System"><img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=FFFFFF" alt="MySQL"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3APython&type=repositories"><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD343" alt="Python"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="https://img.shields.io/badge/SQLite-087E9A?style=for-the-badge&logo=sqlite&logoColor=FFFFFF" alt="SQLite"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics"><img src="https://img.shields.io/badge/REST%20API-16A085?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="REST API"/></a>
+<a href="https://github.com/akashbasina02-cloud/GitHub-Portfolio-Analytics/actions"><img src="https://img.shields.io/badge/GitHub%20Actions-6E40C9?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" alt="GitHub Actions"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC&type=repositories"><img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=FFFFFF" alt="C"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AC%2B%2B&type=repositories"><img src="https://img.shields.io/badge/C%2B%2B-004482?style=for-the-badge&logo=cplusplus&logoColor=FFFFFF" alt="C++"/></a>
 <a href="https://github.com/search?q=user%3Aakashbasina02-cloud+language%3AJavaScript&type=repositories"><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=202020" alt="JavaScript"/></a>
@@ -273,7 +317,7 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 | Programming | Python, C, C++, JavaScript |
 | Web development | React, Vite, Tailwind CSS, Node.js, Express |
 | Data science | pandas, NumPy, Matplotlib, data cleaning, KPIs, reporting, supervised ML |
-| Data engineering | SQL, MySQL, relational modeling, star schema, incremental ETL, data quality, window functions |
+| Data engineering | Python ETL, REST API ingestion, SQLite, SQL, MySQL, relational modeling, star schema, incremental loads, data quality, window functions |
 | Geospatial | MapLibre, OpenStreetMap, route visualization |
 | Quality | Unit and HTTP integration tests, GitHub Actions, SQL lineage, artifact integrity, reproducible outputs |
 | Engineering | AutoCAD, projections, interactive 3D digital twins and process simulation |
@@ -286,11 +330,11 @@ All nine public projects from [this account](https://github.com/akashbasina02-cl
 
 <img src="github-metrics-2027.svg" alt="Verified public project repository counts and project categories" width="100%"/>
 
-<sub>These are verified public project counts from this account, grouped by focus, not skill ratings or an overall GitHub rank. Account-wide and per-project earned stars are verified snapshots; click a count in the project index for the current GitHub page.</sub>
+<sub>The account has 11 public repositories: ten projects and one profile README. These verified project counts are grouped by focus, not skill ratings or an overall GitHub rank. Account-wide and per-project earned stars are verified snapshots; click a count in the project index for the current GitHub page.</sub>
 
 ### GitHub repository stars
 
-**20 total earned stars** · Verified 1 January 2027 (IST) (18 across 9 projects + 2 on this profile repository).
+**20 total earned stars** · Verified 1 January 2027 (IST) (18 across 10 projects + 2 on this profile repository).
 
 <a href="https://github.com/akashbasina02-cloud?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/Verified%20earned%20stars-20-DB2777?style=for-the-badge&labelColor=171329&logo=github&logoColor=FA93BC" alt="20 earned stars, verified 1 January 2027 (IST)"/></a>
 <a href="https://github.com/akashbasina02-cloud/akashbasina02-cloud"><img src="https://img.shields.io/github/stars/akashbasina02-cloud/akashbasina02-cloud?style=for-the-badge&label=Star%20this%20profile&labelColor=171329&color=7C3AED&logo=github&logoColor=FA93BC" alt="Star this profile"/></a>
